@@ -33,7 +33,7 @@ import {
 } from '@/data/portfolio'
 import { cn } from '@/lib/utils'
 
-const siteUrl = 'https://stevenlenard-portfolio.netlify.app/'
+const siteUrl = 'https://stevenlenard-portfolio.vercel.app/'
 const siteTitle = 'Steven Lenard Espaldon | IT Support Specialist & Developer'
 const siteDescription =
   'Meet Steven Lenard E. Espaldon, an aspiring IT support specialist and developer in Batangas. Explore his Flutter, GIS tracking, and IoT projects and BSIT experience.'
@@ -326,7 +326,7 @@ function Hero() {
                 {'\n'}  name: <span className="text-green-600 dark:text-green-300">'Steven Lenard E. Espaldon'</span>,
                 {'\n'}  school: <span className="text-green-600 dark:text-green-300">'BatStateU – Lipa'</span>,
                 {'\n'}  course: <span className="text-green-600 dark:text-green-300">'BS Information Technology'</span>,
-                {'\n'}  stack: [<span className="text-green-600 dark:text-green-300">'Flutter'</span>, <span className="text-green-600 dark:text-green-300">'PHP'</span>, <span className="text-green-600 dark:text-green-300">'MySQL'</span>, <span className="text-green-600 dark:text-green-300">'ESP32'</span>],
+                {'\n'}  stack: [<span className="text-green-600 dark:text-green-300">'Flutter'</span>, <span className="text-green-600 dark:text-green-300">'PHP'</span>, <span className="text-green-600 dark:text-green-300">'GIS'</span>],
                 {'\n'}  deansLister: <span className="text-accent">4</span>,
                 {'\n'}  basedIn: <span className="text-green-600 dark:text-green-300">'Batangas, PH'</span>,
                 {'\n'}  openToWork: <span className="text-accent">true</span>,
@@ -368,7 +368,7 @@ function Story() {
             the Dean's List.
           </>
         }
-        intro="I'm from San Jose, Batangas. I like building systems that solve everyday problems in my community — trash that overflows, trucks no one can find, rentals tracked on paper — and I bring the same care I learned serving customers on the shop floor."
+        intro="I'm from San Jose, Batangas. I like building systems that solve everyday problems in my community — trash that overflows, trucks no one can find, rentals tracked on paper — and I bring the same practical mindset to IT support."
       />
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {storyCards.map((c, i) => (
