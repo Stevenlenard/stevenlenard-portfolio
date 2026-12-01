@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://stevenlenard-portfolio.netlify.app/sitemap.xml
+Sitemap: https://stevenlenard-portfolio.vercel.app/sitemap.xml

@@ -1,27 +1,36 @@
 # Steven Lenard E. Espaldon — Portfolio
 
-Personal portfolio for an aspiring IT support specialist and developer in Batangas, Philippines. It features Steven’s BS Information Technology studies, work experience and awards, and interactive demos of his GIS garbage truck tracker, IoT smart trash bin, and Flutter rental management system.
-
-The site uses TanStack Start, React, TypeScript, Vite, and Tailwind CSS. The editable portfolio content lives in `src/data/portfolio.ts`; routes are in `src/routes`, and the portrait and crawl files are in `public`.
+Personal portfolio for an aspiring IT support specialist and developer in Batangas, Philippines.
 
 ## Run locally
 
 Use Node.js 24 and pnpm 10.
 
 ```sh
-pnpm install --frozen-lockfile
+pnpm install
 pnpm dev
 ```
 
-Open `http://localhost:3000`. Run `pnpm test` for the automated tests and `pnpm run build` for a production build.
+Open `http://localhost:3000`. Run `pnpm test` and `pnpm run build` before deploying.
 
-## Deploy on Netlify
+## Deploy on Vercel
 
-The production URL is `https://stevenlenard-portfolio.netlify.app/`. The Netlify project is linked to `Stevenlenard/stevenlenard-portfolio` with `main` as its production branch. Once the source changes are merged into `main`, pushes to that branch trigger production deploys. The root `netlify.toml` sets Node 24, `pnpm run build`, and the `dist/client` publish directory. The TanStack Start Vite adapter packages the server renderer on Netlify; no manual upload is needed.
+The repository is configured for Vercel with TanStack Start and Nitro.
 
-## Verify in Google Search Console
+1. Import `Stevenlenard/stevenlenard-portfolio` in Vercel.
+2. Keep the framework preset as Vite.
+3. Use `pnpm install` and `pnpm run build`.
+4. Deploy the `main` branch.
 
-1. Make the production site public and confirm the homepage opens without signing in.
-2. Add `https://stevenlenard-portfolio.netlify.app/` as a **URL-prefix** property in Search Console. Choose **HTML file**, put Google's downloaded verification file in `public/` without changing its name or contents, and deploy. Select **Verify** once the file is publicly reachable. Keep the file in place to retain verification.
-3. Submit `sitemap.xml` under **Sitemaps**. Use **URL Inspection** on the homepage to test the live URL and request indexing.
-4. Check **Page indexing** and **Performance** for indexing status and searches for your name. Sitemap submission and an indexing request do not guarantee inclusion or ranking.
+After deployment, replace the URL below with the final Vercel or custom-domain URL if it changes:
+
+- `https://stevenlenard-portfolio.vercel.app/`
+
+## Google Search Console
+
+1. Add the deployed URL as a URL-prefix property.
+2. Verify ownership.
+3. Submit `/sitemap.xml`.
+4. Use URL Inspection and request indexing for `/`.
+
+Indexing and ranking are not guaranteed and may take time.
