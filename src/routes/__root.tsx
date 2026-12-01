@@ -16,6 +16,10 @@ export const Route = createRootRoute({
         name: 'viewport',
         content: 'width=device-width, initial-scale=1',
       },
+      {
+        name: 'google-site-verification',
+        content: 'bAHc_IvHQrFOpUucBfxOwFaYqugkJPSf6-lNpdC9rOU',
+      },
       { title: 'Steven Lenard Espaldon | Portfolio' },
     ],
     links: [
@@ -28,7 +32,7 @@ export const Route = createRootRoute({
       },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;600;800&family=DM+Sans:wght@400;600&family=Space+Mono:wght@400&display=swap',
       },
     ],
   }),
